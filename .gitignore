@@ -1,0 +1,40 @@
+# Quartus
+db/
+incremental_db/
+work/
+output_files/
+
+# Simulation
+transcript
+vsim.wlf
+*.wlf
+*.vcd
+*.log
+
+# Backup files
+*.bak
+*.tmp
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.jou
+*.str
+
+# OpenLane runtime cache (optional)
+runs/*/tmp/*
+runs/*/logs/*
+
+# Keep reports and results
+!runs/*/reports/
+!runs/*/results/
