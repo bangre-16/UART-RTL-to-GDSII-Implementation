@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project implements a Universal Asynchronous Receiver Transmitter (UART) protocol from Register Transfer Level (RTL) to complete GDSII layout using the OpenLane ASIC design flow and the SKY130A Process Design Kit (PDK).
+This project implements a Universal Asynchronous Receiver Transmitter (UART) protocol from Register Transfer Level (RTL) to complete GDSII layout using the OpenLane ASIC design flow and the SKY130A Process Design Kit (PDK) in Kali Linix Operating System.
 
 The design was written in Verilog HDL, functionally verified using ModelSim, synthesized using Yosys, and physically implemented through OpenLane. The final output is a manufacturable GDSII layout along with physical verification reports.
 
